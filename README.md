@@ -5,7 +5,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=anirudh-tech365&label=Profile%20views&color=0e75b6&style=flat" alt="anirudh-tech365" /> </p>
 
-- 🔭 I’m currently working on Projects **Amazone Clone**
+- 🔭 I’m currently working on Projects **Amazon Clone**
 
 - 📫 How to reach me **anirudh841226@gmail.com 6397001018**
 
